@@ -8,15 +8,15 @@ I build **Python and MATLAB labs** for teaching power engineering. My work focus
 
 ## Start with a waveform
 
-**Which harmonic matters most?** In this synthetic 50 Hz sample, removing the fifth harmonic mathematically takes current THD from **24.72% to 14.46%** over orders 2–7. Change the harmonic in the notebook and check the result yourself.
+**Which harmonic matters most?** In this synthetic 50 Hz sample, removing the fifth harmonic mathematically takes current THD from **24.72% to 14.46%** over orders 2–7. Try it in your browser, then download the notebook with your settings. [中文免登录实验](https://aimerrhythme.github.io/Yiding.github.io/labs/?lang=zh#harmonics)
 
 [![Two cycles of current and the relative harmonic amplitudes. The fifth harmonic is largest.](https://raw.githubusercontent.com/Aimerrhythme/ee-lab-toolkit/467e163b30ca32f9babcaaa27d6f5ebbc90865d3/docs/results/harmonics.png)](https://github.com/Aimerrhythme/ee-lab-toolkit/blob/main/notebooks/01-harmonics.ipynb)
 
 | Experiment · 实验 | Run online | Results & code |
 | --- | --- | --- |
-| Current harmonics · 电流谐波 | [Colab](https://colab.research.google.com/github/Aimerrhythme/ee-lab-toolkit/blob/main/notebooks/01-harmonics.ipynb) | [Notebook](https://github.com/Aimerrhythme/ee-lab-toolkit/blob/main/notebooks/01-harmonics.ipynb) · [Python / MATLAB](https://github.com/Aimerrhythme/ee-lab-toolkit/tree/main/tools/fft-thd) |
-| Solar energy under clouds · 光伏日发电量 | [Colab](https://colab.research.google.com/github/Aimerrhythme/ee-lab-toolkit/blob/main/notebooks/02-solar.ipynb) | [Notebook](https://github.com/Aimerrhythme/ee-lab-toolkit/blob/main/notebooks/02-solar.ipynb) · [Python / MATLAB](https://github.com/Aimerrhythme/ee-lab-toolkit/tree/main/tools/pv-daily-features) |
-| Residential demand · 负荷曲线拟合 | [Colab](https://colab.research.google.com/github/Aimerrhythme/ee-lab-toolkit/blob/main/notebooks/03-load-fit.ipynb) | [Notebook](https://github.com/Aimerrhythme/ee-lab-toolkit/blob/main/notebooks/03-load-fit.ipynb) · [Python / MATLAB](https://github.com/Aimerrhythme/ee-lab-toolkit/tree/main/tools/load-curve-dnn-fit) |
+| Current harmonics · 电流谐波 | [Try now](https://aimerrhythme.github.io/Yiding.github.io/labs/#harmonics) · [Colab](https://colab.research.google.com/github/Aimerrhythme/ee-lab-toolkit/blob/main/notebooks/01-harmonics.ipynb) | [Notebook](https://github.com/Aimerrhythme/ee-lab-toolkit/blob/main/notebooks/01-harmonics.ipynb) · [Python / MATLAB](https://github.com/Aimerrhythme/ee-lab-toolkit/tree/main/tools/fft-thd) |
+| Solar energy under clouds · 光伏日发电量 | [Try now](https://aimerrhythme.github.io/Yiding.github.io/labs/#solar) · [Colab](https://colab.research.google.com/github/Aimerrhythme/ee-lab-toolkit/blob/main/notebooks/02-solar.ipynb) | [Notebook](https://github.com/Aimerrhythme/ee-lab-toolkit/blob/main/notebooks/02-solar.ipynb) · [Python / MATLAB](https://github.com/Aimerrhythme/ee-lab-toolkit/tree/main/tools/pv-daily-features) |
+| Daily demand · 负荷曲线拟合 | [Try now](https://aimerrhythme.github.io/Yiding.github.io/labs/#load) · [Colab](https://colab.research.google.com/github/Aimerrhythme/ee-lab-toolkit/blob/main/notebooks/03-load-fit.ipynb) | [Notebook](https://github.com/Aimerrhythme/ee-lab-toolkit/blob/main/notebooks/03-load-fit.ipynb) · [Python / MATLAB](https://github.com/Aimerrhythme/ee-lab-toolkit/tree/main/tools/load-curve-dnn-fit) |
 
 ## Selected work · 项目导航
 
