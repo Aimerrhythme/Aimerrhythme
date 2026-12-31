@@ -1,77 +1,47 @@
-### Hi, I'm Yiding Wang 👋
+# Yiding Wang · Electrical engineering & AI
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2800&pause=800&color=58A6FF&center=true&vCenter=true&width=680&lines=Electrical+engineering+%C3%97+AI+teaching;MATLAB+%2B+Python+lab+tools;Power+%26+IoT+%7C+University+of+Sydney)](https://github.com/Aimerrhythme)
+I build **Python and MATLAB labs** for teaching power engineering. My work focuses on power quality, renewable energy and load modelling. I hold an MEng in Power from the University of Sydney.
 
-![visitors](https://komarev.com/ghpvc/?username=Aimerrhythme&style=flat-square&color=58A6FF&label=visitors)
+我把电气工程问题做成可以运行的课堂实验。从一段电流波形出发，读懂谐波、计算畸变率，再回到电路验证。
 
-Power & IoT engineer (MEng, University of Sydney). Building open teaching tools for vocational / junior-college EE courses — lab demos, not ghostwriting.
+[Engineering portfolio](https://aimerrhythme.github.io/Yiding.github.io/) · [English quick start](https://github.com/Aimerrhythme/ee-lab-toolkit/blob/main/README.en.md) · [中文工具目录](https://github.com/Aimerrhythme/ee-lab-toolkit#tool-index) · [LinkedIn](https://www.linkedin.com/in/yiding-wang-/) · [X](https://x.com/aimerrhyrhm)
 
- MEng ·EE×AI 。
+## Start with a waveform
 
-<table>
-<tr>
-<td width="58%" valign="top">
+**Which harmonic matters most?** In this synthetic 50 Hz sample, removing the fifth harmonic mathematically takes current THD from **24.72% to 14.46%** over orders 2–7. Change the harmonic in the notebook and check the result yourself.
 
-**About**
+[![Two cycles of current and the relative harmonic amplitudes. The fifth harmonic is largest.](https://raw.githubusercontent.com/Aimerrhythme/ee-lab-toolkit/467e163b30ca32f9babcaaa27d6f5ebbc90865d3/docs/results/harmonics.png)](https://github.com/Aimerrhythme/ee-lab-toolkit/blob/main/notebooks/01-harmonics.ipynb)
 
-- 🏫 Teaching-oriented EE × ML materials
-- 🛠️ Dual-runtime lab toolkit: MATLAB + Python, classroom-ready
-- ⚡ Focus: power systems, renewables, load analytics, IoT
+| Experiment · 实验 | Run online | Results & code |
+| --- | --- | --- |
+| Current harmonics · 电流谐波 | [Colab](https://colab.research.google.com/github/Aimerrhythme/ee-lab-toolkit/blob/main/notebooks/01-harmonics.ipynb) | [Notebook](https://github.com/Aimerrhythme/ee-lab-toolkit/blob/main/notebooks/01-harmonics.ipynb) · [Python / MATLAB](https://github.com/Aimerrhythme/ee-lab-toolkit/tree/main/tools/fft-thd) |
+| Solar energy under clouds · 光伏日发电量 | [Colab](https://colab.research.google.com/github/Aimerrhythme/ee-lab-toolkit/blob/main/notebooks/02-solar.ipynb) | [Notebook](https://github.com/Aimerrhythme/ee-lab-toolkit/blob/main/notebooks/02-solar.ipynb) · [Python / MATLAB](https://github.com/Aimerrhythme/ee-lab-toolkit/tree/main/tools/pv-daily-features) |
+| Residential demand · 负荷曲线拟合 | [Colab](https://colab.research.google.com/github/Aimerrhythme/ee-lab-toolkit/blob/main/notebooks/03-load-fit.ipynb) | [Notebook](https://github.com/Aimerrhythme/ee-lab-toolkit/blob/main/notebooks/03-load-fit.ipynb) · [Python / MATLAB](https://github.com/Aimerrhythme/ee-lab-toolkit/tree/main/tools/load-curve-dnn-fit) |
 
-</td>
-<td width="42%" valign="top">
+## Selected work · 项目导航
 
-**Links**
+| Project | A good place to start |
+| --- | --- |
+| [EE Lab Toolkit](https://github.com/Aimerrhythme/ee-lab-toolkit) | Run the same experiment in Python and MATLAB. [See the test runs](https://github.com/Aimerrhythme/ee-lab-toolkit/actions/workflows/ci.yml). |
+| [Simulation case cards](https://github.com/Aimerrhythme/ee-sim-case-cards) | Compare PI and resonant control in a [grid-tie inverter](https://github.com/Aimerrhythme/ee-sim-case-cards/tree/main/cases/grid-tie-inverter-pr). |
+| [EE × AI teaching briefs](https://github.com/Aimerrhythme/ee-ai-teaching-briefs) | Explore [core loss modelling](https://github.com/Aimerrhythme/ee-ai-teaching-briefs/tree/main/works/2026-12-31-magnet-core-loss-ml) and the limits of a physical baseline. |
+| [Open data samples](https://github.com/Aimerrhythme/ee-open-data-samples) | Inspect the CSVs, units, generators and assumptions behind the labs. |
+| [Teaching figures](https://github.com/Aimerrhythme/ee-teaching-figures) | Find editable SVGs of rectifiers, converters and control loops. |
+| [Power & IoT portfolio](https://aimerrhythme.github.io/Yiding.github.io/) | Explore engineering projects, education and experience. |
 
-- 🌐 [Power & IoT portfolio](https://aimerrhythme.github.io/Yiding.github.io/)
-- 🐦 [X @aimerrhyrhm](https://x.com/aimerrhyrhm)
-- 🎓 University of Sydney
+[Formula sheets](https://github.com/Aimerrhythme/ee-cheatsheets) · [Reading notes](https://github.com/Aimerrhythme/ee-ai-reading-notes) · [Suggest a lab](https://github.com/Aimerrhythme/ee-lab-toolkit/issues/new?template=tool_request.md)
 
-</td>
-</tr>
-</table>
+<details>
+<summary>Tools and teaching scope · 工具与教学范围</summary>
 
-### Featured teaching repos
+Python · MATLAB · Simulink · C · Vivado · PSS/E · GitHub Actions
 
-| Repo | What it is |
-|------|------------|
-| [ee-lab-toolkit](https://github.com/Aimerrhythme/ee-lab-toolkit) | Daily MATLAB + Python lab tools (FFT/THD, PWM, …) |
-| [ee-ai-teaching-briefs](https://github.com/Aimerrhythme/ee-ai-teaching-briefs) | Daily EE × AI teaching briefs |
-| [ee-sim-case-cards](https://github.com/Aimerrhythme/ee-sim-case-cards) | Simulink / MATLAB / Python case cards |
-| [ee-cheatsheets](https://github.com/Aimerrhythme/ee-cheatsheets) | EE terminology & formula sheets |
-| [ee-open-data-samples](https://github.com/Aimerrhythme/ee-open-data-samples) | Small public/synthetic datasets + scripts |
-| [ee-teaching-figures](https://github.com/Aimerrhythme/ee-teaching-figures) | SVG/PDF schematics for slides |
-| [ee-ai-reading-notes](https://github.com/Aimerrhythme/ee-ai-reading-notes) | Weekly EE × AI reading notes |
+These materials support vocational and undergraduate engineering classes. The sample data are synthetic. Students should design their own experiments, check assumptions and write their own reports.
 
-### Stack
+</details>
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![MATLAB](https://img.shields.io/badge/MATLAB-0076A8?style=flat-square&logo=mathworks&logoColor=white)
-![Simulink](https://img.shields.io/badge/Simulink-E87722?style=flat-square&logo=mathworks&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-
-Power systems · renewables · load clustering · IoT / FPGA (Vivado) · optimization
-
-### GitHub
-
-<table>
-<tr>
-<td valign="top">
-
-<img height="150" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=Aimerrhythme&show_icons=true&theme=tokyonight&hide_border=true&hide_title=true" />
-
-</td>
-<td valign="top">
-
-<img height="150" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Aimerrhythme&layout=compact&theme=tokyonight&hide_border=true&hide_title=true&langs_count=6" />
-
-</td>
-</tr>
-</table>
-
-<img alt="GitHub streak" src="https://streak-stats.demolab.com?user=Aimerrhythme&theme=tokyonight&hide_border=true" />
-
-<img alt="GitHub trophies" src="https://github-profile-trophy.vercel.app/?username=Aimerrhythme&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4&column=6&row=1" />
+<details>
+<summary>Community chess · 互动棋盘</summary>
 
 ### ♟️ Community chess · 互动棋盘
 
@@ -137,6 +107,34 @@ It's <!-- BEGIN TURN -->black<!-- END TURN --> to move.
 
 </details>
 
+</details>
+
+<details>
+<summary>Activity & extras · 活动与互动</summary>
+
+### GitHub activity
+
+<table>
+<tr>
+<td valign="top">
+
+<img height="150" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=Aimerrhythme&show_icons=true&theme=tokyonight&hide_border=true&hide_title=true" />
+
+</td>
+<td valign="top">
+
+<img height="150" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Aimerrhythme&layout=compact&theme=tokyonight&hide_border=true&hide_title=true&langs_count=6" />
+
+</td>
+</tr>
+</table>
+
+<img alt="GitHub streak" src="https://streak-stats.demolab.com?user=Aimerrhythme&theme=tokyonight&hide_border=true" />
+
+<img alt="GitHub trophies" src="https://github-profile-trophy.vercel.app/?username=Aimerrhythme&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4&column=6&row=1" />
+
+![visitors](https://komarev.com/ghpvc/?username=Aimerrhythme&style=flat-square&color=58A6FF&label=visitors)
+
 ### Fun
 
 <picture>
@@ -152,6 +150,4 @@ It's <!-- BEGIN TURN -->black<!-- END TURN --> to move.
 
 </details>
 
----
-
-> **Teaching disclaimer.** Materials are for classroom demonstration and self-study. They are not coursework submissions or thesis ghostwriting.
+</details>
